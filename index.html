@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title> SECURE PASSWORD ANALYSER </title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+  <h1>Password Security Checker</h1>
+
+  <p class="hint">Password must contain:</p>
+
+  <ul class="rules">
+    <li>At least 8 characters</li>
+    <li>One uppercase letter</li>
+    <li>One lowercase letter</li>
+    <li>One number</li>
+    <li>One special character</li>
+  </ul>
+
+  <input type="password" id="password" placeholder="Enter password">
+
+  <button onclick="checkStrength()">Analyse</button>
+
+  <p id="result"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
